@@ -1,0 +1,1 @@
+off`nchcp 65001  -jar "C:\Adicionales_Moviles\hello-sdd-main\hello-sdd-main\habits-cli\habits-java\target\habits-cli-1.0.0-jar-with-dependencies.jar" list
