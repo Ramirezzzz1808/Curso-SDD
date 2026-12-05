@@ -1,0 +1,12 @@
+{
+  "version" : 1,
+  "habits" : [ {
+    "name" : "Estudiar Java",
+    "completions" : [ "2026-09-18" ],
+    "created_at" : "2026-09-18"
+  }, {
+    "name" : "Estudiar Matematicas",
+    "completions" : [ "2026-09-18" ],
+    "created_at" : "2026-09-18"
+  } ]
+}
